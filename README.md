@@ -1,6 +1,6 @@
 # Who can reach the orders database?
 
-[![Lab checks](https://github.com/junaidnox/cloud-network-labs/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/junaidnox/cloud-network-labs/actions/workflows/checks.yml)
+[Local verification · 5 tests](VERIFICATION.md) · [GitHub Actions runs](https://github.com/junaidnox/cloud-network-labs/actions/workflows/checks.yml)
 
 This lab describes one intended connection at three layers. AWS Terraform uses security group references, a Huawei Cloud VPC exercise checks an IPv4 allowlist, and Kubernetes selects the client by pod label. Each layer uses different evidence to identify the caller.
 
