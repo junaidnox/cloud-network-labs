@@ -1,0 +1,26 @@
+{
+  "rules": [
+    {
+      "source": "10.42.1.0/24",
+      "port": 5432,
+      "protocol": "TCP"
+    }
+  ],
+  "cases": [
+    {
+      "source": "10.42.1.9",
+      "port": 5432,
+      "expected": "ALLOW"
+    },
+    {
+      "source": "10.42.2.9",
+      "port": 5432,
+      "expected": "DENY"
+    },
+    {
+      "source": "10.42.1.9",
+      "port": 443,
+      "expected": "DENY"
+    }
+  ]
+}
